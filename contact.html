@@ -4,72 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Zainullah Khan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <style>
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            margin-top: 50px;
-        }
-        input, textarea {
-            width: 100%;
-            padding: 15px;
-            background: var(--secondary);
-            border: 1px solid rgba(100, 255, 218, 0.2);
-            border-radius: 5px;
-            color: white;
-            margin-bottom: 20px;
-            outline: none;
-        }
-        input:focus, textarea:focus { border-color: var(--accent); }
-        @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; } }
-    </style>
 </head>
 <body>
-    <nav>
-        <div class="logo">ZK.</div>
+    <nav aria-label="Main navigation">
+        <a class="logo" href="index.html" aria-label="Zainullah Khan home">ZK.</a>
         <div class="nav-links">
             <a href="index.html">01. Home</a>
-            <a href="skills.html">02. Skills</a>
-            <a href="projects.html">03. Projects</a>
-            <a href="education.html">04. Education</a>
-            <a href="contact.html" style="color: var(--accent);">05. Contact</a>
+            <a href="skill.html">02. Skills</a>
+            <a href="Project.html">03. Projects</a>
+            <a href="Education.html">04. Education</a>
+            <a href="contact.html" aria-current="page">05. Contact</a>
         </div>
     </nav>
-
-    <div class="container" style="padding-top: 120px; text-align: center;">
-        <h2 class="section-title" style="justify-content: center;">Get In Touch</h2>
-        <p style="max-width: 600px; margin: 0 auto 50px; color: var(--text-dim);">
-            I’m currently looking for new opportunities. Whether you have a project in mind or just want to chat about SQA trends, my inbox is always open.
-        </p>
-
-        <div class="contact-grid">
-            <div style="text-align: left;">
-                <h3 style="margin-bottom: 20px; color: #e6f1ff;">Let's Talk</h3>
-                <p style="margin-bottom: 10px;"><i class="fas fa-envelope" style="color: var(--accent); margin-right: 10px;"></i> ullahr474@gmail.com</p>
-                <p style="margin-bottom: 30px;"><i class="fas fa-map-marker-alt" style="color: var(--accent); margin-right: 10px;"></i> Pakistan</p>
-                
-                <div style="display: flex; gap: 20px;">
-                    <a href="https://linkedin.com/in/zainullah-khan-0b69371a0" class="social-link" style="font-size: 1.5rem;"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://github.com/iamzainullah" class="social-link" style="font-size: 1.5rem;"><i class="fab fa-github"></i></a>
-                    <a href="https://instagram.com/zainullah_khanmarwat" class="social-link" style="font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+    <main class="container">
+        <header class="page-heading">
+            <p class="eyebrow">Have a QA opportunity or project?</p>
+            <h1>Get in touch</h1>
+            <p>I’m happy to connect about software quality, testing, and QA opportunities.</p>
+        </header>
+        <section class="contact-grid section" aria-label="Contact details and message form">
+            <div class="card">
+                <h2>Contact details</h2>
+                <div class="contact-details">
+                    <p>Email: <a href="mailto:ullahr474@gmail.com">ullahr474@gmail.com</a></p>
+                    <p>Phone: <a href="tel:+923003047633">+92 300 3047633</a></p>
+                    <p>Location: Hyderabad, Sindh, Pakistan</p>
+                    <p>LinkedIn: <a href="https://www.linkedin.com/in/zainullah-khan0" target="_blank" rel="noopener noreferrer">zainullah-khan0</a></p>
+                    <p>GitHub: <a href="https://github.com/Zainullah-SQA" target="_blank" rel="noopener noreferrer">Zainullah-SQA</a></p>
                 </div>
             </div>
-
-            <form action="mailto:ullahr474@gmail.com" method="post" enctype="text/plain">
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea rows="5" placeholder="Your Message" required></textarea>
-                <button type="submit" class="btn" style="width: 100%; cursor: pointer;">Send Message</button>
+            <form class="card contact-form" action="mailto:ullahr474@gmail.com" method="post" enctype="text/plain">
+                <label for="name">Your name
+                    <input id="name" name="name" type="text" autocomplete="name" required>
+                </label>
+                <label for="email">Your email
+                    <input id="email" name="email" type="email" autocomplete="email" required>
+                </label>
+                <label for="message">Message
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </label>
+                <button type="submit" class="btn">Send message</button>
             </form>
-        </div>
-    </div>
-
-    <footer style="margin-top: 100px; padding: 40px; text-align: center; color: var(--text-dim); font-size: 0.8rem;">
-        Designed & Built by Zainullah Khan Marwat © 2026
-    </footer>
+        </section>
+    </main>
+    <footer class="site-footer">Zainullah Khan · Hyderabad, Sindh, Pakistan</footer>
 </body>
 </html>

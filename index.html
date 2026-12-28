@@ -1,27 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zainullah Khan's software quality assurance portfolio, experience, skills, and projects.">
+    <title>Zainullah Khan | SQA Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-    <nav>
-        <div class="logo">ZK.</div>
+    <nav aria-label="Main navigation">
+        <a class="logo" href="index.html" aria-label="Zainullah Khan home">ZK.</a>
         <div class="nav-links">
-            <a href="index.html">01. Home</a>
-            <a href="skills.html">02. Skills</a>
-            <a href="projects.html">03. Projects</a>
-            <a href="education.html">04. Education</a>
+            <a href="index.html" aria-current="page">01. Home</a>
+            <a href="skill.html">02. Skills</a>
+            <a href="Project.html">03. Projects</a>
+            <a href="Education.html">04. Education</a>
             <a href="contact.html">05. Contact</a>
         </div>
     </nav>
 
-    <div class="container" style="height: 50vh; display: flex; flex-direction: column; justify-content: center; padding: 0 10%;">
-        <p style="color: var(--accent); font-family: monospace;">Hi, my name is</p>
-        <h1 style="font-size: 4rem; color: #e6f1ff;">Zainullah Khan Marwat.</h1>
-        <h2 style="font-size: 3.5rem; color: var(--text-dim);">I ensure digital perfection.</h2>
-        <p style="max-width: 500px; margin: 20px 0 40px;">Hybrid SQA Engineer specialized in breaking things so your customers don't. From Selenium automation to deep API audits.</p>
-        <a href="projects.html" class="btn">View My Work</a>
-    </div>
+    <main>
+        <section class="container hero">
+            <div>
+                <p class="eyebrow">Hi, my name is</p>
+                <h1>Zainullah Khan.</h1>
+                <h2>I build confidence in software quality.</h2>
+                <p class="hero-copy">
+                    SQA Engineer with hands-on experience in manual, functional, regression, and API testing,
+                    along with Selenium automation using Python. I focus on clear test evidence, reproducible
+                    defects, and dependable releases.
+                </p>
+                <div class="button-row">
+                    <a class="btn" href="Project.html">Explore my projects</a>
+                    <a class="btn btn-secondary" href="contact.html">Get in touch</a>
+                </div>
+            </div>
+            <aside class="hero-panel">
+                <h3>Quality, from test to release</h3>
+                <ul class="focus-list">
+                    <li>Manual and regression testing</li>
+                    <li>API testing with Postman</li>
+                    <li>Selenium WebDriver with Python</li>
+                    <li>JIRA defects and TestRail cases</li>
+                </ul>
+            </aside>
+        </section>
+
+        <section class="container section" aria-labelledby="experience-title">
+            <h2 class="section-title" id="experience-title">QA experience</h2>
+            <div class="grid">
+                <article class="card">
+                    <p class="card-label">SQA ENGINEER</p>
+                    <h3>Net2Apps</h3>
+                    <p>Validated CodeBot workflows associated with SAP SuccessFactors, documented defects, and retested fixes.</p>
+                </article>
+                <article class="card">
+                    <p class="card-label">QA TESTING</p>
+                    <h3>Developers Hub Corporation</h3>
+                    <p>Performed manual and API testing, recording clear defect reproduction steps in JIRA.</p>
+                </article>
+                <article class="card">
+                    <p class="card-label">LIVE WEBSITE QA</p>
+                    <h3>Tekgen Technical Institute</h3>
+                    <p>Tested Tekgen and Tekgen Global, managed cases in TestRail, and tracked defects through JIRA.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="container section" aria-labelledby="education-summary">
+            <h2 class="section-title" id="education-summary">Education</h2>
+            <article class="card">
+                <p class="card-label">2022 — 2026</p>
+                <h3>BS Software Engineering · SZABIST</h3>
+                <p>Hyderabad, Sindh · CGPA: 3.4/4.0</p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">Zainullah Khan · SQA Engineer · Hyderabad, Sindh, Pakistan</footer>
 </body>
 </html>
