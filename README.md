@@ -36,6 +36,6 @@ HTML, CSS, JavaScript, Python, Selenium WebDriver, Postman, JIRA, TestRail
 
 ## Contact
 
-- LinkedIn: [zainullah-khan0](https://www.linkedin.com/in/zainullah-khan0)
+- LinkedIn: [zainullah-khan0]([https://www.linkedin.com/in/zainullah-khan0](https://www.linkedin.com/in/zainullah-khan-0b69371a0?utm_source=share_via&utm_content=profile&utm_medium=member_android))
 - GitHub: [Zainullah-SQA](https://github.com/Zainullah-SQA)
 - Email: [ullahr474@gmail.com](mailto:ullahr474@gmail.com)
