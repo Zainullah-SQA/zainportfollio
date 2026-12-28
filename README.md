@@ -1,36 +1,41 @@
-# Interactive-Portfolio 
-[![GitHub](https://img.shields.io/github/license/AjitVerma15/Interactive-Portfolio?color=green)](https://img.shields.io/github/license/AjitVerma15/Interactive-Portfolio)
-## A Resposive and attractive portfolio for Developers 🔥
-A clean, beautiful and responsive portfolio templete with using only HTML and css.
-Later on add some javascript for animation and designing.
-visit the website [here.](https://ajitverma15.github.io/Interactive-Portfolio/)
+# Zainullah Khan | SQA Engineer
 
+Software Engineering graduate and SQA Engineer from Hyderabad, Sindh, Pakistan.
 
-![ezgif com-optimize](https://user-images.githubusercontent.com/53833570/87217363-f9e6ff00-c365-11ea-9e1a-4d017964f2b4.gif)
+## Portfolio
 
-## Sections:
-💥 About me\
-💥 Education\
-💥 Cretification\
-💥 Skills\
-💥 Projects\
-💥 Contact me
+This responsive portfolio presents my QA experience, technical skills, education, and projects.
 
-## Technology used:
-- HTML
-- CSS
+### Professional Focus
 
-## Illustration and Images
-- [Undraw](https://undraw.co/)
-- [Hackerblock](https://hack.codingblocks.com/)
+- Manual, functional, regression, UI, and integration testing
+- API testing with Postman
+- Test automation with Selenium WebDriver and Python
+- Defect reporting and tracking with JIRA
+- Test management with TestRail
+- SRS documentation and test case design
+- Positive/negative testing and cross-browser checks
 
-## For the Future
-I'm in the process of learning javascript So,i didn't add any of it 
-If you can help us with these.Please don't hesitate to open a pull request.
-- Add a page loader
-- Add some Animation
-- Enable Dark mode
-- Add some more Section
+### Experience
 
-## Reference 
-Some Design idea are taken from [Ashutosh Hathidara](https://github.com/ashutosh1919/masterPortfolio)
+- **SQA Engineer — Net2Apps:** Validated CodeBot workflows associated with SAP SuccessFactors configuration, including Talent Intelligence Hub settings.
+- **QA Tester Intern — Developers Hub Corporation:** Performed manual and API testing and logged defects in JIRA.
+- **QA & Web Intern — Tekgen Technical Institute:** Tested two live production websites and managed test evidence in TestRail and JIRA.
+- **Innovation & Entrepreneurship Intern — Excelerate:** Developed and pitched a startup concept.
+
+### Projects
+
+- **Mentexa:** AI study companion with SRS documentation, test case design, and functional/integration testing.
+- **CodeBot & SAP SuccessFactors:** Configuration validation and expected-versus-actual testing.
+- **Live QA:** Cross-browser, form, link, responsive UI, and production deployment checks.
+- **E-Commerce and Python:** HTML/CSS/JavaScript front end with manual test coverage, plus Quiz App, GUI Calculator, and Student Attendance Tracker.
+
+### Technology
+
+HTML, CSS, JavaScript, Python, Selenium WebDriver, Postman, JIRA, TestRail
+
+## Contact
+
+- LinkedIn: [zainullah-khan0](https://www.linkedin.com/in/zainullah-khan0)
+- GitHub: [Zainullah-SQA](https://github.com/Zainullah-SQA)
+- Email: [ullahr474@gmail.com](mailto:ullahr474@gmail.com)
